@@ -1,14 +1,15 @@
 # Controller
 Resembles a controller using inputs from a keyboard or a game controller. Uses SDL (*Simple DirectMedia Library*) for input events.
 
-Path: "Engine/Controller.h"
+Type: Class
+Path: <Controller.h>
 
 ## Constructors
 * [Controller](#controller)()
 
 ## Variables
-* *std::map<std::string, ButtonAction>* button_actions
-* *std::map<std::string, StickAction>* stick_actions
+* std::map<std::string, ButtonAction> *button_actions*
+* std::map<std::string, StickAction> *stick_actions*
 
 ## Functions
 * *void* [BindButtonPress](#bindbuttonpress)(std::string name, std::function<void()> button_press_function)
